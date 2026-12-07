@@ -26,8 +26,8 @@ Run the scene and display the output.
 
 ## PROGRAM:
 
-# Developed by: NITHISH S
-# Register no: 212224240105
+# Developed by: Kamesh A
+# Register no: 212225230123
 
 
 ### player.cs :
